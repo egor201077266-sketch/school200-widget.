@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:padding="12dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/title" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="SCHOOL 200" android:textColor="#FFFFFF"
+            android:textStyle="bold" android:textSize="14sp"/>
+        <TextView android:id="@+id/class_label" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="10А"
+            android:textColor="#B9A5FF" android:textStyle="bold" android:textSize="13sp"/>
+    </LinearLayout>
+    <TextView android:id="@+id/day" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="СЕГОДНЯ"
+        android:textColor="#A7A2B5" android:textSize="10sp" android:paddingTop="3dp"/>
+    <TextView android:id="@+id/lessons" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:text="Загружаем расписание…" android:textColor="#F4F1FA"
+        android:textSize="12sp" android:lineSpacingExtra="2dp"
+        android:gravity="center_vertical" android:maxLines="4"/>
+    <TextView android:id="@+id/footer" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Обновление…"
+        android:textColor="#A7A2B5" android:textSize="9sp"/>
+</LinearLayout>
